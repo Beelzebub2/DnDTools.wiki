@@ -6,7 +6,8 @@
 **Possible causes:**
 - Check if the **network interface** in your settings is correct.
 - Make sure you're **not using a VPN**, **ExitLag**, or other network routing tools — these can interfere with packet capture.
-- Make sure to have wireshark installed, if it's in a different drive then C:\ then configure the path in settings
+- Make sure to have **Wireshark installed**.  
+  If it’s installed on a different drive than `C:\`, configure the correct path in **Settings**.
 
 ---
 
@@ -26,6 +27,14 @@
 
 ---
 
+## 🧠 Is this a virus?
+**Absolutely not.**
+- The project is **fully open source**, so you can **inspect every line of code** yourself.
+- All builds are created automatically using **GitHub Actions**, ensuring **transparency and security**.
+- You can verify the source code and the exact binaries used — nothing hidden, nothing shady.
+
+---
+
 ## 🐞 I'm having issues, what should I do?
 **Steps to report a problem:**
 1. Go to our [GitHub Issues](https://github.com/YourRepoHere/issues) page and describe the bug.  
@@ -35,4 +44,3 @@
 ---
 
 💡 *If your question isn’t listed here, feel free to ask on Discord or open a new issue on GitHub!*
-
